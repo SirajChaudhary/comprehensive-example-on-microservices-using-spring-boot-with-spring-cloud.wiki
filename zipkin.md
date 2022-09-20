@@ -1,0 +1,1 @@
+![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/start-zipkin-server.PNG)
