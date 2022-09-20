@@ -1,3 +1,14 @@
+### How to create a [Dockerfile](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/Dockerfile)
+```
+FROM java:8
+
+EXPOSE 8081
+
+ADD target/airport-pilot-service-0.0.1-SNAPSHOT.jar airport-pilot-service-0.0.1-SNAPSHOT.jar
+
+ENTRYPOINT ["java", "-jar", "airport-pilot-service-0.0.1-SNAPSHOT.jar"]
+```
+
 ### How to create and push docker images
 
 **Stepl:** Login to hub.docker.com<br />
