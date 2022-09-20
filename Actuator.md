@@ -40,28 +40,28 @@ info:
   author: Siraj Chaudhary
 ```
 **Step3:** You can hit various actuator provided built-in endpoints now to monitor your microservice<br />
-_actuator-output1_
+<br />_actuator-output1_
 ![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/actuator-output1.PNG)
 
-_actuator-output2_
+<br />_actuator-output2_
 ![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/actuator-output2.PNG)
 
-_actuator-output3_
+<br />_actuator-output3_
 ![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/actuator-output3.PNG)
 
-_actuator-output4_
+<br />_actuator-output4_
 ![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/actuator-output4.PNG)
 
-_actuator-output5_
+<br />_actuator-output5_
 ![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/actuator-output5.PNG)
 
-_actuator-output6_
+<br />_actuator-output6_
 ![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/actuator-output6.PNG)
 
-_actuator-output7_
+<br />_actuator-output7_ **Here is how we create our own custom actuator endpoint**
 ![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/actuator-output7.PNG)
 
-_actuator-output8_
+<br />_actuator-output8_
 ![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/actuator-output8.PNG)
 
 **Reference**<br />
