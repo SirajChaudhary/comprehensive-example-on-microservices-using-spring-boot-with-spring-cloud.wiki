@@ -1,4 +1,4 @@
-How to create and push docker images
+### How to create and push docker images
 
 **Stepl:** Login to hub.docker.com<br />
 `docker login`
@@ -16,3 +16,37 @@ How to create and push docker images
 `docker push sirajchaudhary/airport:airport-pilot-service`
 
 Similarly build and push all docker images for other microservices.|
+
+
+ 
+
+ 
+
+### How to create and push docker images without creating Dockerfile
+
+**Stepl:** Install Docker Desktop<br />
+https: //docs. docker. com/desktop/windows/install
+
+**Step2:** Build the docker image of your spring boot project
+`./mvnw spring-boot :build—image`
+
+**Step3:** Login to hub.docker.com
+`docker login`
+
+**Step4:** Check docker image
+`docker images`
+
+**Step5:** You can tag and push a new image to the repository
+```
+docker tag xxxxxxxx sirajchaudhary/airport:airport-pilot-service
+docker push sirajchaudhary/airport:airport-pilot-service
+
+where,
+	xxxxxxxx is docker image id
+	sirajchaudhary is docker account username
+	airport is docker repository
+	airport-pilot-service is tag
+```
+ 
+
+Note: Similarly we can push multiple docker images to single repository by tagging with different names
