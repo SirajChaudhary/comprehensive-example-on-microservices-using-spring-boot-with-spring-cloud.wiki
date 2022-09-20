@@ -1,3 +1,8 @@
+**Actuator**
+* spring-boot-actuator module provides production-ready features for your microservice such as health check-up, auditing, metrics gathering, HTTP tracing, env, etc.
+* It uses HTTP or JMX endpoints to expose operational information about any running microservice. You can enable or disable each individual endpoint.
+* It provides a number of built-in endpoints and lets you add your own.
+
 **Step1:** Add actuator maven dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/pom.xml)
 ```
 <!-- spring boot starter actuator -->
