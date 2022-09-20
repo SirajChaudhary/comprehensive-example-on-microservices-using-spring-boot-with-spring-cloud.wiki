@@ -3,7 +3,7 @@
 * It uses HTTP or JMX endpoints to expose operational information about any running microservice. You can enable or disable each individual endpoint.
 * It provides a number of built-in endpoints and lets you add your own.
 
-Steps to setup spring-boot-actuator module into your spring-boot microservice
+Steps to setup spring-boot-actuator module into your spring-boot microservice<br />
 **Step1:** Add actuator maven dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/pom.xml)
 ```
 <!-- spring boot starter actuator -->
