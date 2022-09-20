@@ -13,8 +13,7 @@
 **Step1:** Download SonarQube
 https://www.sonarqube.org/success-download-community-edition/
 
-Note: You can check prerequisites to setup SonarQube<br /> 
-https://docs.sonarqube.org/latest/requirements/requirements/<br />
+Note: You can check prerequisites to setup SonarQube https://docs.sonarqube.org/latest/requirements/requirements/<br />
 -We need atleast JDK11 to run this bat file.<br />
 -We can use PostGre, Oracle, SQLServer RDBMS
 
@@ -22,11 +21,11 @@ https://docs.sonarqube.org/latest/requirements/requirements/<br />
 
 **Step3:** Run SonarQube server 'http://localhost:9000/' with default username and password as admin
 
-**Step4:** Setup to scan your microservices on sonarqube server
+**Step4:** Setup to scan your microservices on sonarqube server<br />
 On SonarQube server -> click choose manually -> create a project "AirportPilotService" -> choose repository "locally" -> provide a token "something" -> continue -> select project type "maven" -> It will show one maven command as shown below which we need to run on microservice so it will be scanned to analyse for code quality by sonarqube server.
-
+```
 mvn clean verify sonar:sonar -Dsonar.projectKey=AirportPilotService -Dsonar.host.url=http://localhost:9000 -Dsonar.login=dd92c038614aa54b926e2b1f76cd32b32db80acd
-  
+```  
 
 Note: Similarly create a separate project on sonarqube server for every microservice. 
 
