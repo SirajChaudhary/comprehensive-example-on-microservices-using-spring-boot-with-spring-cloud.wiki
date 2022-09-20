@@ -50,3 +50,9 @@ where,
  
 
 Note: Similarly we can push multiple docker images to single repository by tagging with different names
+
+### Docker Desktop Console
+![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/docker-desktop-console.png)
+
+### Docker Hub
+![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/docker-hub-output.png)
