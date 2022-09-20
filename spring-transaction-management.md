@@ -1,3 +1,5 @@
+_how to configure spring transaction management_
+
 **Step1:** Add following annotation on class level at service layer. <br />
 [@Transactional(readOnly = true)](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/java/com/airport/pilot/service/PilotServiceImpl.java)
 
