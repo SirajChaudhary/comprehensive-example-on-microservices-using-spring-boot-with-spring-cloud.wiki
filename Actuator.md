@@ -39,7 +39,7 @@ info:
   description: Its a microservice for pilot service
   author: Siraj Chaudhary
 ```
-**Step3:** You can hit various actuator provided built-in endpoints now to monitor your microservice<br />
+**Step3:** You can hit various actuator provided built-in endpoints now to monitor different metrics of your microservice<br />
 <br />_actuator-output1_
 ![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/actuator-output1.PNG)
 
