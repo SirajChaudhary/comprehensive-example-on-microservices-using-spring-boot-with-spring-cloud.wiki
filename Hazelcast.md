@@ -88,7 +88,7 @@ _You can see more properties in the following sample file to configure hazelcast
 * https://github.com/hazelcast/hazelcast/blob/master/hazelcast/src/main/resources/hazelcast-full-example.yaml
 
 
-**Reference:**<br />
+**Reference:**
 * https://hazelcast.com/blog/spring-boot
 * https://github.com/hazelcast/hazelcast/blob/master/hazelcast/src/test/resources/hazelcast-fullconfig-without-network.yaml
 * https://spring.io/guides/gs/caching
