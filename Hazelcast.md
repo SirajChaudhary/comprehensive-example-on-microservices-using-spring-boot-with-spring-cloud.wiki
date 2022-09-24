@@ -12,10 +12,10 @@ Note: Lets divide cache implementation for spring-boot microservices in two phas
 </dependency>
 ```
 
-**Step2:** Enable caching by putting following annotation on main class<br />
+**Step2:** Enable caching by putting following annotation on [main class](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/java/com/airport/pilot/AirportPilotServiceApplication.java)<br />
 @EnableCaching
 
-**Step3:** Use following different cache annotations as per needs on service layer<br />
+**Step3:** Use following different cache annotations as per needs on [service layer](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/java/com/airport/pilot/service/PilotServiceImpl.java)<br />
 @Cacheable: It is used on the method level to let spring know that the response of the method are cacheable.<br />
 @CachePut: It updates the cache. The updateXXX method will always be executed and updates the cache.<br />
 @CacheEvict: It is used when we need to evict (remove) the cache previously loaded of data. it will clear the cache.<br />
