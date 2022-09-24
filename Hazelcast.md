@@ -37,10 +37,10 @@ _**Note: Spring by default uses ConcurrentHashMap as cache. We will replace it t
 
 ***
 
-**NOW LETS IMPLEMENT HAZLECAST CACHE** (STEP5 TO STEP7) 
+**NOW LETS IMPLEMENT HAZLECAST CACHE** (STEP5 TO STEP7)<br />
+We have to use Hazelcast as Cache Manager.
 
 ***
-We have to use Hazelcast as Cache Manager.
 
 **Step5:** You need to mark [request(VO)](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/java/com/airport/pilot/request/Pilot.java), [response(DTO)](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/java/com/airport/pilot/response/PilotResponse.java) objects with Serializable interface
 
