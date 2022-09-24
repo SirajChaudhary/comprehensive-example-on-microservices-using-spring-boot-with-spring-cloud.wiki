@@ -30,8 +30,10 @@ _Note:_<br />
 -We can set many other cache properties<br />
 https://docs.spring.io/spring-framework/docs/current/reference/html/integration.html#cache
 
-**Step4:** You can add following line into the properties file to show the query on console which hit the DB. If the data will be retrieved from cache rather DB then the query won't be displayed on console.<br />
+**Step4:** You can add following line into the [properties file](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/resources/application.yml) to show the query on console which hit the DB. If the data will be retrieved from cache rather DB then the query won't be displayed on console.<br />
+```
 spring.jpa.show-sql=true
+```
 
 Note: Spring by default uses ConcurrentHashMap as cache. We will replace it to Hazelcast cache.
 
