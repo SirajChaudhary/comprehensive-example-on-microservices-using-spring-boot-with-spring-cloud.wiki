@@ -35,12 +35,12 @@
 </plugin>
 <!-- Jacoco plug-in for Code Coverage -->
 ```
-**Step2:** 
+**Step2:** Run
 ```
 * mvn test 
 * mvn verify
 ```
-**Step3:** Visit URL for code coverage output
+**Step3:** Visit URL for code coverage
 ```
 ${YOUR_PROJECT_WORKSPACE}/microservices-using-spring-boot-with-spring-cloud/airport-pilotservice/target/site/jacoco/index.html
 ```
