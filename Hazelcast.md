@@ -13,7 +13,7 @@ Note: Lets divide cache implementation for spring-boot microservices in two phas
 ```
 
 **Step2:** Enable caching by putting following annotation on [main class](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/java/com/airport/pilot/AirportPilotServiceApplication.java)<br />
-@EnableCaching
+* **@EnableCaching**
 
 **Step3:** Use following different cache annotations as per needs on [service layer](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/java/com/airport/pilot/service/PilotServiceImpl.java)<br />
 * **@Cacheable:** It is used on the method level to let spring know that the response of the method are cacheable.<br />
@@ -23,9 +23,9 @@ Note: Lets divide cache implementation for spring-boot microservices in two phas
 * **@CacheConfig:** Shares some common cache-related settings at class-level.
 
 _Note:_<br />
--We can define multiple cache on a method `@Cacheable({"myCache1", "myCache2"})` <br />
--We can define cache on a condition `@Cacheable(cacheNames="myCache", condition="#name.length() < 32")` <br />
--We can set many other cache properties <br />
+* _We can define multiple cache on a method_ `@Cacheable({"myCache1", "myCache2"})` <br />
+* _We can define cache on a condition_ `@Cacheable(cacheNames="myCache", condition="#name.length() < 32")` <br />
+* _We can set many other cache properties by referring this URL,_<br />
 https://docs.spring.io/spring-framework/docs/current/reference/html/integration.html#cache
 
 **Step4:** You can add following line into the [properties file](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/resources/application.yml) to show the query on console which hit the DB. If the data will be retrieved from cache rather DB then the query won't be displayed on console.<br />
@@ -35,11 +35,12 @@ spring.jpa.show-sql=true
 
 _**Note: Spring by default uses ConcurrentHashMap as cache. We will replace it to Hazelcast cache.**_
 
+***
 
+**NOW LETS IMPLEMENT HAZLECAST CACHE** (STEP5 TO STEP7) 
 
-**LETS IMPLEMENT HAZLECAST CACHE NOW.** (STEP5 TO STEP7) 
-
--We have to use Hazelcast as Cache Manager.
+***
+We have to use Hazelcast as Cache Manager.
 
 **Step5:** You need to mark request(VO), response(DTO) objects with Serializable interface
 
@@ -76,16 +77,15 @@ hazelcast:
         size: 5000
 ```
 
--You can see more properties in the following sample file to configure hazelcast.yaml<br />
+Note: You need to set cache evict policy in hazelcast.yaml such as (Eviction policy has following values)
+* **NONE** (by default): No eviction.
+* **LRU**: Least recently used entries will be removed.
+* **LFU**: Least frequently used entries will be removed.
+* **RANDOM**: Randomly selected entries will be removed.
+
+
+_You can see more properties in the following sample file to configure hazelcast.yaml_<br />
 https://github.com/hazelcast/hazelcast/blob/master/hazelcast/src/main/resources/hazelcast-full-example.yaml
-
-
-_Note:_ You need to set cache evict policy in hazelcast.yaml such as,<br />
-Eviction policy has following values:
-* NONE (by default): No eviction.
-* LRU: Least recently used entries will be removed.
-* LFU: Least frequently used entries will be removed.
-* RANDOM: Randomly selected entries will be removed.
 
 
 **Reference:**<br />
