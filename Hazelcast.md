@@ -85,14 +85,14 @@ You need to set cache evict policy in hazelcast.yaml such as (Eviction policy ha
 
 
 _You can see more properties in the following sample file to configure hazelcast.yaml_<br />
-https://github.com/hazelcast/hazelcast/blob/master/hazelcast/src/main/resources/hazelcast-full-example.yaml
+* https://github.com/hazelcast/hazelcast/blob/master/hazelcast/src/main/resources/hazelcast-full-example.yaml
 
 
 **Reference:**<br />
-https://hazelcast.com/blog/spring-boot/<br />
-https://github.com/hazelcast/hazelcast/blob/master/hazelcast/src/test/resources/hazelcast-fullconfig-without-network.yaml<br />
-https://spring.io/guides/gs/caching/<br />
-https://docs.spring.io/spring-boot/docs/2.0.x/reference/html/boot-features-caching.html<br />
-https://docs.spring.io/spring-boot/docs/2.0.x/reference/html/boot-features-caching.html#boot-features-caching-provider-hazelcast<br />
-https://docs.spring.io/spring-framework/docs/current/reference/html/integration.html#cache<br />
-https://www.youtube.com/watch?v=cN8-4_Eka9A
+* https://hazelcast.com/blog/spring-boot
+* https://github.com/hazelcast/hazelcast/blob/master/hazelcast/src/test/resources/hazelcast-fullconfig-without-network.yaml
+* https://spring.io/guides/gs/caching
+* https://docs.spring.io/spring-boot/docs/2.0.x/reference/html/boot-features-caching.html
+* https://docs.spring.io/spring-boot/docs/2.0.x/reference/html/boot-features-caching.html#boot-features-caching-provider-hazelcast
+* https://docs.spring.io/spring-framework/docs/current/reference/html/integration.html#cache
+* https://www.youtube.com/watch?v=cN8-4_Eka9A
