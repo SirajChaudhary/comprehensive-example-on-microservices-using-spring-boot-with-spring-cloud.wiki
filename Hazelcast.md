@@ -16,18 +16,16 @@ Note: Lets divide cache implementation for spring-boot microservices in two phas
 @EnableCaching
 
 **Step3:** Use following different cache annotations as per needs on [service layer](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/java/com/airport/pilot/service/PilotServiceImpl.java)<br />
-@Cacheable: It is used on the method level to let spring know that the response of the method are cacheable.<br />
-@CachePut: It updates the cache. The updateXXX method will always be executed and updates the cache.<br />
-@CacheEvict: It is used when we need to evict (remove) the cache previously loaded of data. it will clear the cache.<br />
-@Caching: Regroups multiple cache operations to be applied on a method.<br />
-@CacheConfig: Shares some common cache-related settings at class-level.
+* **@Cacheable:** It is used on the method level to let spring know that the response of the method are cacheable.<br />
+* **@CachePut:** It updates the cache. The updateXXX method will always be executed and updates the cache.<br />
+* **@CacheEvict:** It is used when we need to evict (remove) the cache previously loaded of data. it will clear the cache.<br />
+* **@Caching:** Regroups multiple cache operations to be applied on a method.<br />
+* **@CacheConfig:** Shares some common cache-related settings at class-level.
 
 _Note:_<br />
--We can define multiple cache on a method<br />
-@Cacheable({"myCache1", "myCache2"})<br />
--We can define cache on a condition<br />
-@Cacheable(cacheNames="myCache", condition="#name.length() < 32")<br />
--We can set many other cache properties<br />
+-We can define multiple cache on a method `@Cacheable({"myCache1", "myCache2"})` <br />
+-We can define cache on a condition `@Cacheable(cacheNames="myCache", condition="#name.length() < 32")` <br />
+-We can set many other cache properties 
 https://docs.spring.io/spring-framework/docs/current/reference/html/integration.html#cache
 
 **Step4:** You can add following line into the [properties file](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/resources/application.yml) to show the query on console which hit the DB. If the data will be retrieved from cache rather DB then the query won't be displayed on console.<br />
