@@ -33,7 +33,7 @@ https://docs.spring.io/spring-framework/docs/current/reference/html/integration.
 spring.jpa.show-sql=true
 ```
 
-_**Spring by default uses ConcurrentHashMap as cache. We will replace it to Hazelcast cache.**_
+_**Note: Spring by default uses ConcurrentHashMap as cache. We will replace it to Hazelcast cache.**_
 
 ***
 
