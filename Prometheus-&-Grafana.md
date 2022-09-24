@@ -1,4 +1,4 @@
-### Prometheus & Grafana: Monitoring & Alerting systems
+**Prometheus & Grafana:** Monitoring & Alerting systems
 * These tools are used together for monitoring & alerting the microservices.
 * They work on top of the Actuator.<br /> 
 Actuator endpoints -> (Micrometer) -> Prometheus datasource -> Grafana GUI
