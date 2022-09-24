@@ -4,7 +4,7 @@
 Note: Lets divide cache implementation for spring-boot microservices in two phases. In the first phase we will implement first layer of cache using spring provided caching with spring-boot-starter-cache dependency (step1 to step4) and then on top of it in phase two we will implement a third party cache technology (spring supported cache providers are JCache, Generic, EhCache 2.x, Hazelcast, Infinispan, Couchbase, Redis, Caffeine, Simple)
 
 
-**Step1:** Add spring boot starter cache dependency
+**Step1:** Add spring boot starter cache dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/pom.xml)
 ```xml
 <dependency>
 	<groupId>org.springframework.boot</groupId>
@@ -43,7 +43,7 @@ Note: Spring by default uses ConcurrentHashMap as cache. We will replace it to H
 
 **Step5:** You need to mark request(VO), response(DTO) objects with Serializable interface
 
-**Step6:** Add Hazelcast dependency
+**Step6:** Add Hazelcast dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/pom.xml)
 ```xml
 <dependency>
     <groupId>com.hazelcast</groupId>
@@ -52,7 +52,7 @@ Note: Spring by default uses ConcurrentHashMap as cache. We will replace it to H
 </dependency>
 ```
 
-**Step7:** Create hazelcast.yaml on classpath and add hazelcast configuration into it.<br />
+**Step7:** Create [hazelcast.yaml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/resources/hazelcast.yaml) on classpath and add hazelcast configuration into it.<br />
 Note: You can create hazelcast.yaml or hazelcast.xml or @Bean for hazelcast configuration
 ```xml
 hazelcast:
