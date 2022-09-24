@@ -36,3 +36,13 @@ Note:<br />
 -You can create custom quality gates (by defining your custom quality profiles).<br />
 -There is official docker image for SonarQube server.<br />
 -One generated token can be used for all sonar projects (microservices).
+<br /><br />
+**Sonarqube Server Snapshots**
+<br /><br />
+![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/sonarqube%20server%20output1.PNG)
+<br /><br /><br />
+![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/sonarqube%20server%20output2.PNG)
+<br /><br /><br />
+![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/sonarqube%20server%20output3.PNG)
+<br /><br /><br />
+![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/sonarqube%20server%20output4.PNG)
