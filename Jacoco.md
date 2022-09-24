@@ -1,7 +1,7 @@
 **Code Coverge:** Industry benchmark for code coverage is 80%
 
 **How to run Code Coverge** <br /><br />
-**Step1:** Add Jacoco plugin in pom.xml and exclude packages which you don't want to be executed for code coverage. <br />
+**Step1:** Add Jacoco plugin in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/pom.xml) and exclude packages which you don't want to be executed for code coverage. <br />
 ```
 <!-- Jacoco plug-in for Code Coverage -->
 <plugin>
