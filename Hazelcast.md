@@ -22,7 +22,7 @@
 * **@Caching:** Regroups multiple cache operations to be applied on a method.<br />
 * **@CacheConfig:** Shares some common cache-related settings at class-level.
 
-_Note:_<br />
+_Points:_<br />
 * _We can define multiple cache on a method_ `@Cacheable({"myCache1", "myCache2"})` <br />
 * _We can define cache on a condition_ `@Cacheable(cacheNames="myCache", condition="#name.length() < 32")` <br />
 * _We can set many other cache properties by referring this URL,_<br />
