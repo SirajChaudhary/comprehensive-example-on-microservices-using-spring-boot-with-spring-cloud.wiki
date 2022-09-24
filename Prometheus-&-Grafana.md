@@ -1,4 +1,4 @@
-**Prometheus & Grafana:** Monitoring & Alerting systems
+### Prometheus & Grafana: Monitoring & Alerting systems
 * These tools are used together for monitoring & alerting the microservices.
 * They work on top of the Actuator.<br /> 
 Actuator endpoints -> (Micrometer) -> Prometheus datasource -> Grafana GUI
@@ -63,6 +63,8 @@ localhost:9090
 
 _Note:_ Prometheus UI is not upto the mark so we use Grafana which is more advance UI to display different metrics.
 
+![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/prometheus%20server%20console.PNG)
+
 
 **Grafana:** It is a multi-platform open source analytics and interactive visualization web application. It provides charts, graphs, and alerts for the web when connected to supported data sources.
 
@@ -116,5 +118,7 @@ click notification channel -> add channel -> add email which will be notified ->
 you will get a CPI usage alert on email
 
 
-
 _Note:_ Docker images are also available for Prometheus & Grafana, if you wanna use it instead of these setup.
+
+
+![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/grafana%20server%20console.PNG)
