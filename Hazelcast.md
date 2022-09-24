@@ -54,7 +54,7 @@ We have to use Hazelcast as Cache Manager.
 ```
 
 **Step7:** Create [hazelcast.yaml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/resources/hazelcast.yaml) on classpath and add hazelcast configuration into it.<br />
-Note: You can create hazelcast.yaml or hazelcast.xml or @Bean for hazelcast configuration
+You can create hazelcast.yaml or hazelcast.xml or @Bean for hazelcast configuration
 ```xml
 hazelcast:
   network:
