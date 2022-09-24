@@ -1,7 +1,7 @@
 **Hazelcast Setup**
 
 
-Note: Lets divide cache implementation for spring-boot microservices in two phases. In the first phase we will implement first layer of cache using spring provided caching with spring-boot-starter-cache dependency (step1 to step4) and then on top of it in phase two we will implement a third party cache technology (spring supported cache providers are JCache, Generic, EhCache 2.x, Hazelcast, Infinispan, Couchbase, Redis, Caffeine, Simple)
+Lets divide cache implementation for spring-boot microservices in two phases. In the first phase we will implement first layer of cache using spring provided caching with spring-boot-starter-cache dependency (step1 to step4) and then on top of it in phase two we will implement a third party cache technology (spring supported cache providers are JCache, Generic, EhCache 2.x, Hazelcast, Infinispan, Couchbase, Redis, Caffeine, Simple)
 
 
 **Step1:** Add spring boot starter cache dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/pom.xml)
@@ -33,7 +33,7 @@ https://docs.spring.io/spring-framework/docs/current/reference/html/integration.
 spring.jpa.show-sql=true
 ```
 
-_**Note: Spring by default uses ConcurrentHashMap as cache. We will replace it to Hazelcast cache.**_
+_**Spring by default uses ConcurrentHashMap as cache. We will replace it to Hazelcast cache.**_
 
 ***
 
@@ -77,7 +77,7 @@ hazelcast:
         size: 5000
 ```
 
-Note: You need to set cache evict policy in hazelcast.yaml such as (Eviction policy has following values)
+You need to set cache evict policy in hazelcast.yaml such as (Eviction policy has following values)
 * **NONE** (by default): No eviction.
 * **LRU**: Least recently used entries will be removed.
 * **LFU**: Least frequently used entries will be removed.
