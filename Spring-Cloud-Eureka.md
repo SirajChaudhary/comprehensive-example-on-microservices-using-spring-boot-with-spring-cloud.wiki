@@ -29,7 +29,7 @@ eureka:
 
 When a eureka client registers with eureka server, it provides meta-data about itself — such as host, port, health indicator URL, home page, and other details.
 
-**Step1:** Add spring cloud eureka client dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/pom.xml) in every microservice and api-gateway microservice
+**Step1:** Add spring cloud eureka client dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/pom.xml) in every microservice.
 ```
 <!-- spring cloud starter eureka client -->
 <dependency>
@@ -38,7 +38,7 @@ When a eureka client registers with eureka server, it provides meta-data about i
 	<version>${spring-cloud.version}</version>
 </dependency>
 ```
-**Step2:** Add spring cloud eureka client properties in [application.yaml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/resources/application.yml) in every microservice and api-gateway microservice
+**Step2:** Add spring cloud eureka client properties in [application.yaml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/resources/application.yml) in every microservice.
 ```
 # EUREKA SERVER URL
 eureka:
