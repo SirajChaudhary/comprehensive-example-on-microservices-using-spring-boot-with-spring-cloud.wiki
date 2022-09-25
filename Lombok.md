@@ -1,7 +1,7 @@
 **Step1:** Download Lombok jar file<br />
 https://mvnrepository.com/artifact/org.projectlombok/lombok
 
-**Step2:** Start Lombok installation by running command and then select eclipse installed "eclipse.exe" path (It will auto detect eclipse installation)
+**Step2:** Start Lombok installation by running following command and then select eclipse installed "eclipse.exe" path (It will auto detect eclipse installation)
 ```
 java -jar lombok-1.16.18.jar
 ```
