@@ -1,7 +1,10 @@
+Spring Cloud Circuit breaker provides an abstraction across different circuit breaker implementations. It provides a consistent API to use in your applications allowing you the developer to choose the circuit breaker implementation that best fits your needs for your app. Supported Implementations are,
+* [Resilience4J](https://github.com/resilience4j/resilience4j)
+* [Spring Retry](https://github.com/spring-projects/spring-retry)
 
-Example: writing a circuit breaker for downstream airport-pilot-service so if the airport-pilot-service is down we send a dummy response as its result
+_**Example:** writing a circuit breaker for downstream airport-pilot-service so if the airport-pilot-service is down we send a dummy response as its result_
 
-**Step1:** Add spring cloud circuit breaker resilience4j dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-flight-service/pom.xml) in upstream microservice
+**Step1:** Add spring cloud circuit breaker resilience4j dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-flight-service/pom.xml) in airport-flight-service upstream microservice
 ```
 <!-- spring cloud starter circuit breaker (resilience4j implementation) -->
 <dependency>
@@ -16,7 +19,7 @@ Example: writing a circuit breaker for downstream airport-pilot-service so if th
 	<artifactId>spring-boot-starter-aop</artifactId>
 </dependency>
 ```
-**Step2:** Add spring cloud circuit breaker resilience4j properties in [application.yml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-flight-service/src/main/resources/application.yml) in upstream microservice
+**Step2:** Add spring cloud circuit breaker resilience4j properties in [application.yml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-flight-service/src/main/resources/application.yml) in airport-flight-service upstream microservice
 ```
 # SPRING CLOUD CIRCUIT BREAKER WITH RESILIENCE4J IMPLEMENTATION
 # Spring Cloud Circuit breaker provides an abstraction across different circuit breaker implementations 
@@ -40,4 +43,4 @@ resilience4j:
         allowHealthIndicatorToFail: 'true'
         registerHealthIndicator: 'true'
 ```
-**Step3:** [Create a circuit breaker](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-flight-service/src/main/java/com/airport/flight/circuitbreaker/PilotServiceCircuitBreaker.java) in a upstream microservice for a downstream microservice
+**Step3:** [Create a circuit breaker](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-flight-service/src/main/java/com/airport/flight/circuitbreaker/PilotServiceCircuitBreaker.java) in airport-flight-service upstream microservice for a downstream airport-pilot-service microservice
