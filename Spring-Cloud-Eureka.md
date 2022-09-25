@@ -4,7 +4,7 @@ Eureka is the Netflix Service Discovery Server and Client.
 
 ### Spring Cloud Eureka Server
 
-**Step1:** Add spring cloud eureka server dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/eureka-server/pom.xml#L34) in eureka-server microservice.
+**Step1:** Add spring cloud netflix eureka server dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/eureka-server/pom.xml#L34) in eureka-server microservice.
 ``` 
 <!-- spring cloud starter eureka server -->
 <dependency>
@@ -13,7 +13,7 @@ Eureka is the Netflix Service Discovery Server and Client.
 </dependency>
 ```
 
-**Step2:** Add spring cloud eureka server properties in [application.yaml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/eureka-server/src/main/resources/application.yml) in eureka-server microservice.
+**Step2:** Add spring cloud netflix eureka server properties in [application.yaml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/eureka-server/src/main/resources/application.yml) in eureka-server microservice.
 ```
 # EUREKA SERVER PROPERTIES
 eureka:
@@ -31,7 +31,7 @@ eureka:
 
 When a eureka client registers with eureka server, it provides meta-data about itself — such as host, port, health indicator URL, home page, and other details.
 
-**Step1:** Add spring cloud eureka client dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/pom.xml) in every microservice.
+**Step1:** Add spring cloud netflix eureka client dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/pom.xml) in every microservice.
 ```
 <!-- spring cloud starter eureka client -->
 <dependency>
@@ -40,7 +40,7 @@ When a eureka client registers with eureka server, it provides meta-data about i
 	<version>${spring-cloud.version}</version>
 </dependency>
 ```
-**Step2:** Add spring cloud eureka client properties in [application.yaml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/resources/application.yml) in every microservice.
+**Step2:** Add spring cloud netflix eureka client properties in [application.yaml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/resources/application.yml) in every microservice.
 ```
 # EUREKA SERVER URL
 eureka:
