@@ -1,0 +1,20 @@
+**Step1:** Download Lombok jar file<br />
+https://mvnrepository.com/artifact/org.projectlombok/lombok
+
+**Step2:** Start Lombok installation by running command and then select eclipse installed "eclipse.exe" path (It will auto detect eclipse installation)
+```
+java -jar lombok-1.16.18.jar
+```
+![image](https://user-images.githubusercontent.com/76120970/192159351-e92cab0d-f4c5-452a-ae74-605b585af5a6.png)
+
+Step3: Add Lombok dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/pom.xml) in every microservice
+```
+<!-- lombok -->
+<dependency>
+	<groupId>org.projectlombok</groupId>
+	<artifactId>lombok</artifactId>
+	<scope>provided</scope>
+</dependency>
+```
+
+Step4: Use Lombok for VO, DTO, [Entity](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/java/com/airport/pilot/entity/PilotEntity.java) 
