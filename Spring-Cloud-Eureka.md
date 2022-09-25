@@ -9,7 +9,7 @@
 </dependency>
 ```
 
-**Step2:** Add eureka server properties in [application.yaml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/eureka-server/src/main/resources/application.yml) in eureka-server microservice
+**Step2:** Add spring cloud eureka server properties in [application.yaml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/eureka-server/src/main/resources/application.yml) in eureka-server microservice
 ```
 # EUREKA SERVER PROPERTIES
 eureka:
@@ -34,7 +34,7 @@ eureka:
 	<version>${spring-cloud.version}</version>
 </dependency>
 ```
-**Step2:** Add eureka client properties in [application.yaml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/resources/application.yml)
+**Step2:** Add spring cloud eureka client properties in [application.yaml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/resources/application.yml) in every microservice and api-gateway microservice
 ```
 # EUREKA SERVER URL
 eureka:
