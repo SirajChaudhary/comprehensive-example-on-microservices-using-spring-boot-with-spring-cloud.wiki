@@ -1,5 +1,7 @@
 Eureka is the Netflix Service Discovery Server and Client.
 
+![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/eureka-server-console.PNG)
+
 ### Spring Cloud Eureka Server
 
 **Step1:** Add spring cloud eureka server dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/eureka-server/pom.xml#L34) in eureka-server microservice.
@@ -51,5 +53,3 @@ eureka:
 ```
 @EnableEurekaClient
 ```
-
-![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/eureka-server-console.PNG)
