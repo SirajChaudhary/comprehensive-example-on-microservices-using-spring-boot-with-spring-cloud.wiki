@@ -1,6 +1,6 @@
 SLF4J with Logback (Faccade Design Pattern)
 * SLF4J, Logback are part of spring-boot-starter-web dependency. 
-* Spring Boot supports different logging providers such as Java Util Logging, Log4j2 and logback based on configuration provided
+* Spring Boot supports different logging providers such as Java Util Logging, Log4j2 and Logback based on configuration provided
 * Logback is default logging framework for spring boot.
 * Logback herarchy levels are ALL -> TRACE -> DEBUG -> INFO -> WARN -> ERROR -> FATAL -> OFF
 * We'll use SLF4J with Logback implementation (Faccade Design Pattern). 
