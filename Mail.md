@@ -1,6 +1,6 @@
 You can send an email using spring-boot-starter-mail module.
 
-**Step1:** Add spring boot starter mail dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-bookings-service/pom.xml)
+**Step1:** Add spring boot starter mail dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-bookings-service/pom.xml) in the microservice
 ```
 <!-- spring boot starter mail -->
 <dependency>
