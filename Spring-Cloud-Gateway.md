@@ -9,7 +9,7 @@ Spring Cloud Gateway aims to provide a simple, yet effective way to route to API
 </dependency>
 ```
 
-**Step2:** Add spring cloud gateway properties in [application.yml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/api-gateway/src/main/resources/application.yml)
+**Step2:** Add spring cloud gateway properties in [application.yml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/api-gateway/src/main/resources/application.yml) in api-gateway microservice
 ```
 spring:
   cloud:
