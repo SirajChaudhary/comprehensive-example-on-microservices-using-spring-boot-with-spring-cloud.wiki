@@ -16,7 +16,7 @@ Example: writing a circuit breaker for downstream airport-pilot-service so if th
 	<artifactId>spring-boot-starter-aop</artifactId>
 </dependency>
 ```
-**Step2:** Add spring cloud circuit breaker resilience4j dependency in [application.yml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-flight-service/src/main/resources/application.yml)
+**Step2:** Add spring cloud circuit breaker resilience4j properties in [application.yml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-flight-service/src/main/resources/application.yml) in upstream microservice
 ```
 # SPRING CLOUD CIRCUIT BREAKER WITH RESILIENCE4J IMPLEMENTATION
 # Spring Cloud Circuit breaker provides an abstraction across different circuit breaker implementations 
@@ -40,4 +40,4 @@ resilience4j:
         allowHealthIndicatorToFail: 'true'
         registerHealthIndicator: 'true'
 ```
-**Step3:** [Create a circuit breaker](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-flight-service/src/main/java/com/airport/flight/circuitbreaker/PilotServiceCircuitBreaker.java) in a upstream service for a downstream service
+**Step3:** [Create a circuit breaker](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-flight-service/src/main/java/com/airport/flight/circuitbreaker/PilotServiceCircuitBreaker.java) in a upstream microservice for a downstream microservice
