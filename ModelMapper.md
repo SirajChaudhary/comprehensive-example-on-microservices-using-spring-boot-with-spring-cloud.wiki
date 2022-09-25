@@ -1,4 +1,4 @@
-ModelMapper is a simple, intelligent, object Mapping library that automatically maps objects to each other (e.g. VO to DTO and vice versa)
+ModelMapper is a simple, intelligent, object mapping library that automatically maps objects to each other (e.g. VO to DTO and vice versa)
 
 **Step1:** Add modelmapper dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/pom.xml) in every microservice
 ```
