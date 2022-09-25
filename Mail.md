@@ -9,7 +9,7 @@ You can send an email using spring-boot-starter-mail module.
 </dependency>
 ```
 
-**Step2:** Add mail properties in [application.yml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-bookings-service/src/main/resources/application.yml)
+**Step2:** Add mail properties in [application.yml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-bookings-service/src/main/resources/application.yml) in the microservice.
 ```
 spring:
   # SEND MAIL PROPERTIES
