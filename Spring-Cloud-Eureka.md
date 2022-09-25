@@ -29,7 +29,7 @@ eureka:
 
 ### Spring Cloud Eureka Clients
 
-When a eureka client registers with eureka server, it provides meta-data about itself — such as host, port, health indicator URL, home page, and other details.
+When a eureka client registers with eureka server, it provides meta-data about itself — such as host (IP address), port, health indicator URL, home page, and other details.
 
 **Step1:** Add spring cloud netflix eureka client dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/pom.xml) in every microservice.
 ```
