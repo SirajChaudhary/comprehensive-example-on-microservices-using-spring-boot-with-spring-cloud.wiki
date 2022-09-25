@@ -45,4 +45,4 @@ resilience4j:
 ```
 **Step3:** [Create a circuit breaker](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-flight-service/src/main/java/com/airport/flight/circuitbreaker/PilotServiceCircuitBreaker.java) in a upstream microservice (airport-flight-service) for a downstream microservice (airport-pilot-service)
 
-**Step4:** [Use a created circuit breaker](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/f7eec85908ddfbf1bc64437f559b954301dbbd6a/airport-flight-service/src/main/java/com/airport/flight/service/FlightServiceImpl.java) in a upstream microservice (airport-flight-service) for a downstream microservice (airport-pilot-service)
+**Step4:** [Call a created circuit breaker](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/f7eec85908ddfbf1bc64437f559b954301dbbd6a/airport-flight-service/src/main/java/com/airport/flight/service/FlightServiceImpl.java) in a upstream microservice (airport-flight-service) for a downstream microservice (airport-pilot-service)
