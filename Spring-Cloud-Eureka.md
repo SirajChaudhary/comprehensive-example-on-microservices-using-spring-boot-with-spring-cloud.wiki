@@ -47,7 +47,7 @@ eureka:
       url:
         defaultZone: 'http://localhost:8761/eureka
 ```
-**Step3:** Mark [main class](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/java/com/airport/pilot/AirportPilotServiceApplication.java) with following annotation
+**Step3:** Mark [main class](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/java/com/airport/pilot/AirportPilotServiceApplication.java) with following annotation in every microservice.
 ```
 @EnableEurekaClient
 ```
