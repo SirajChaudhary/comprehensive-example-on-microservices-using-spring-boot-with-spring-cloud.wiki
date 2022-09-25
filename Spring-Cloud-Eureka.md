@@ -2,7 +2,7 @@ Eureka is the Netflix Service Discovery Server and Client.
 
 ### Spring Cloud Eureka Server
 
-**Step1:** Add spring cloud eureka server dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/eureka-server/pom.xml#L34) in eureka-server microservice
+**Step1:** Add spring cloud eureka server dependency in [pom.xml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/eureka-server/pom.xml#L34) in eureka-server microservice.
 ``` 
 <!-- spring cloud starter eureka server -->
 <dependency>
@@ -11,7 +11,7 @@ Eureka is the Netflix Service Discovery Server and Client.
 </dependency>
 ```
 
-**Step2:** Add spring cloud eureka server properties in [application.yaml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/eureka-server/src/main/resources/application.yml) in eureka-server microservice
+**Step2:** Add spring cloud eureka server properties in [application.yaml](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/eureka-server/src/main/resources/application.yml) in eureka-server microservice.
 ```
 # EUREKA SERVER PROPERTIES
 eureka:
@@ -20,7 +20,7 @@ eureka:
     fetch-registry: 'false'
 ```
 
-**Step3:** Mark [main class](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/eureka-server/src/main/java/com/airport/eureka/server/EurekaServerApplication.java) with following annotation
+**Step3:** Mark [main class](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/eureka-server/src/main/java/com/airport/eureka/server/EurekaServerApplication.java) with following annotation in eureka-server microservice.
 ```
 @EnableEurekaServer
 ```
