@@ -17,4 +17,4 @@ java -jar lombok-1.16.18.jar
 </dependency>
 ```
 
-**Step4:** Use Lombok for your VO, DTO, [Entity](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/java/com/airport/pilot/entity/PilotEntity.java) 
+**Step4:** Use Lombok for your [VO](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/java/com/airport/pilot/request/Pilot.java), [DTO](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/java/com/airport/pilot/response/PilotResponse.java), [Entity](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/java/com/airport/pilot/entity/PilotEntity.java) 
