@@ -51,3 +51,5 @@ eureka:
 ```
 @EnableEurekaClient
 ```
+
+![](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/snapshots/eureka-server-console.PNG)
