@@ -1,5 +1,6 @@
-**Step1:** Download Lombok jar file<br />
-https://mvnrepository.com/artifact/org.projectlombok/lombok
+Project Lombok is a java library that automatically plugs into your editor. It is used to minimize/remove the boilerplate code by just using some annotations. It also increases the readability of the source code and saves space. It saves the development time.
+
+**Step1:** Download [Lombok jar](https://mvnrepository.com/artifact/org.projectlombok/lombok) file<br />
 
 **Step2:** Start Lombok installation by running following command and then select eclipse installed "eclipse.exe" path (It will auto detect eclipse installation)
 ```
