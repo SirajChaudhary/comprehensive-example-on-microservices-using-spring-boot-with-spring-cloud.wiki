@@ -45,4 +45,4 @@ We can create our own custom exception having custom error message, custom error
 
 **Step3:** [Call/Throw custom exception](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/java/com/airport/pilot/service/PilotServiceImpl.java)<br />
 
-Whenever a custom exception is thrown, the appropriate exception handler method of controller advice class will be called.
+Whenever a custom exception is thrown the appropriate exception handler method of controller advice class will be called.
