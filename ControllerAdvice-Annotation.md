@@ -1,6 +1,8 @@
 Exception Handling
+1. Global Exception Handling
+2. Custom Exception Handling
 
-### 1. Global Exception Handling
+### Global Exception Handling
 
 A controller advice (@ControllerAdvice) allows you exception handling across the whole application, not just to an individual controller. You can think of them as an annotation driven interceptor thrown by methods annotated with @RequestMapping and similar.
 
@@ -34,7 +36,7 @@ public ResponseEntity<Map<String, Object>> handlePilotCustomException(PilotCusto
 }
 ```
 
-### 2. Custom Exception Handling
+### Custom Exception Handling
 We can create our own custom exception having custom error message, custom error code and other fields.<br />
 
 **Step1:** Create [a custom exception class](https://github.com/SirajChaudhary/comprehensive-example-on-microservices-using-spring-boot-with-spring-cloud/blob/master/airport-pilot-service/src/main/java/com/airport/pilot/exception/PilotCustomException.java)
