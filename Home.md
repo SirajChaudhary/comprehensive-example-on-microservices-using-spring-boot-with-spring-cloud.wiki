@@ -1,1 +1,1 @@
-# Wiki
+# <span style="align=center">Wiki</span>
